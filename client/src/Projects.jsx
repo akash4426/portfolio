@@ -58,7 +58,7 @@ const projects = [
     title: "GenAI Job Search System",
     description: "GenAI-powered job search assistant that performs resume-aware job ranking using semantic embeddings and FAISS vector-based retrieval for contextual relevance rather than keyword matching.",
     tech: ["Python", "Embeddings", "Machine Learning"],
-    link: "https://jobspy-genai-latest.onrender.com/",
+    link: "https://jobspy-1-s9on.onrender.com",
     category: "GenAI",
     color: "#f59e0b"
   },
